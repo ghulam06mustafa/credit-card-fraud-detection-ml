@@ -1,0 +1,24 @@
+
+# Data manipulation and numerical computation
+numpy
+pandas
+
+# Data visualization
+matplotlib
+seaborn
+
+# Traditional machine learning
+scikit-learn
+scipy
+
+# Imbalanced learning
+imbalanced-learn
+
+# Gradient boosting algorithms
+xgboost
+lightgbm
+catboost
+
+# Research notebooks
+jupyter
+ipykernel
